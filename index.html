@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vanna's Skincare — Vẻ đẹp cá tính, chăm da chuẩn gu</title>
+  <meta name="description" content="Vanna's Skincare chuyên mỹ phẩm chăm sóc da chính hãng 100%. Tư vấn routine chuẩn khoa học cho từng loại da.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-[#FDFBFB] text-[#2A161A]">
+
+  <div class="bg-[#5E0B1D] text-white text-xs sm:text-[13px] py-2 px-4 text-center">
+    <p class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+      <span class="font-medium tracking-wide">✨ Miễn phí vận chuyển toàn quốc cho đơn từ 499.000đ</span>
+      <span class="hidden sm:inline opacity-40">|</span>
+      <span class="hidden sm:inline opacity-90">Nhập mã <strong class="text-[#F9E4EA] tracking-wider">VANNA10</strong> giảm thêm 10% đơn đầu tiên</span>
+    </p>
+  </div>
+
+  <header class="site-header sticky top-0 z-50">
+    <input type="checkbox" id="mobile-menu-toggle" class="css-control" aria-label="Mở menu điều hướng">
+
+    <div class="header-inner max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+
+      <a href="index.html" class="flex items-center gap-2.5 shrink-0 group" aria-label="Trang chủ Vanna's Skincare">
+        <img src="images/logo.png.webp" alt="Logo Vanna's Skincare" class="brand-logo-img h-14 sm:h-16 w-auto object-contain transition-transform duration-300 group-hover:scale-105">
+      </a>
+
+      <form action="products.html" method="get" class="hidden lg:flex flex-1 max-w-md mx-2 relative">
+        <input
+          type="text"
+          name="q"
+          placeholder="Tìm serum, kem chống nắng, tẩy trang..."
+          aria-label="Tìm kiếm sản phẩm"
+          class="w-full h-11 pl-4 pr-12 rounded-full bg-[#FDFBFB] border border-[#EBD4DC] text-sm text-[#2A161A] placeholder-[#9B7E85] focus:outline-none focus:border-[#5E0B1D] focus:bg-white transition-all"
+        >
+        <button type="submit" aria-label="Tìm kiếm" class="absolute right-1.5 top-1.5 w-8 h-8 rounded-full bg-[#5E0B1D] text-white flex items-center justify-center hover:bg-[#470816] transition-colors">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M10.5 18a7.5 7.5 0 100-15 7.5 7.5 0 000 15z"/>
+          </svg>
+        </button>
+      </form>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium shrink-0" aria-label="Điều hướng chính">
+        <a href="index.html" class="nav-link active">Trang chủ</a>
+        <a href="products.html" class="nav-link">Sản phẩm</a>
+        <a href="#routine-goi-y" class="nav-link">Routine 3 bước</a>
+        <a href="#mini-quiz" class="nav-link">Chọn theo da</a>
+      </nav>
+
+      <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+        <a href="cart.html" class="relative w-10 h-10 rounded-full border border-[#EBD4DC] bg-white hover:bg-[#F9E4EA] hover:border-[#A33B52] flex items-center justify-center text-[#5E0B1D] transition-all" aria-label="Giỏ hàng">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 4h2l2.4 10.2a2 2 0 002 1.5h8.2a2 2 0 001.9-1.4L21 8H7"/>
+            <circle cx="10" cy="20" r="1.4" fill="currentColor"/>
+            <circle cx="18" cy="20" r="1.4" fill="currentColor"/>
+          </svg>
+          <span id="cart-count" class="absolute -top-1 -right-1 min-w-[20px] h-5 px-1 rounded-full bg-[#A33B52] text-white text-[11px] font-bold flex items-center justify-center shadow-sm">0</span>
+        </a>
+
+        <a id="auth-btn" href="auth.html" class="hidden sm:inline-flex items-center gap-2 h-10 px-4 rounded-full bg-[#5E0B1D] hover:bg-[#470816] text-white text-sm font-medium transition-all shadow-sm">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+             <path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM4 21a8 8 0 1116 0"/>
+          </svg>
+          <span id="auth-btn-text">Đăng nhập / Đăng ký</span>
+        </a>
+
+        <label for="mobile-menu-toggle" class="md:hidden w-10 h-10 rounded-full border border-[#EBD4DC] bg-white flex items-center justify-center text-[#5E0B1D] cursor-pointer hover:bg-[#F9E4EA] transition-colors" aria-label="Bật tắt menu">
+          <svg class="menu-icon-open w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <svg class="menu-icon-close w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 6l12 12M18 6L6 18"/>
+          </svg>
+        </label>
+      </div>
+    </div>
+
+
+    <div class="mobile-drawer md:hidden bg-white border-t border-[#F0DCE2] px-4">
+      <div class="py-4 space-y-4">
+        <form action="products.html" method="get" class="relative">
+          <input
+            type="text"
+            name="q"
+            placeholder="Tìm sản phẩm chăm sóc da..."
+            class="w-full h-11 pl-4 pr-12 rounded-full bg-[#FDFBFB] border border-[#EBD4DC] text-sm focus:outline-none focus:border-[#5E0B1D]"
+          >
+          <button type="submit" aria-label="Tìm" class="absolute right-1.5 top-1.5 w-8 h-8 rounded-full bg-[#5E0B1D] text-white flex items-center justify-center">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M10.5 18a7.5 7.5 0 100-15 7.5 7.5 0 000 15z"/>
+            </svg>
+          </button>
+        </form>
+
+        <nav class="flex flex-col space-y-1 text-sm font-medium">
+          <a href="index.html" class="px-3 py-2.5 rounded-xl bg-[#F9E4EA] text-[#5E0B1D]">Trang chủ</a>
+          <a href="products.html" class="px-3 py-2.5 rounded-xl hover:bg-[#FDF2F5] text-[#2A161A]">Tất cả sản phẩm (11)</a>
+          <a href="#routine-goi-y" class="px-3 py-2.5 rounded-xl hover:bg-[#FDF2F5] text-[#2A161A]">Gợi ý Routine 3 bước</a>
+          <a href="#mini-quiz" class="px-3 py-2.5 rounded-xl hover:bg-[#FDF2F5] text-[#2A161A]">Mini-quiz chọn theo loại da</a>
+          <a href="sp6.html" class="px-3 py-2.5 rounded-xl hover:bg-[#FDF2F5] text-[#2A161A]">Chi tiết sản phẩm mẫu</a>
+          <a href="cart.html" class="px-3 py-2.5 rounded-xl hover:bg-[#FDF2F5] text-[#2A161A]">Giỏ hàng (<span id="mobile-cart-count">0</span>)</a>
+        </nav>
+
+        <a href="auth.html" class="w-full h-11 rounded-full bg-[#5E0B1D] text-white text-sm font-medium flex items-center justify-center">
+          Đăng nhập / Đăng ký
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+  
+    <section class="hero-banner-wrap w-full overflow-hidden">
+      <div class="max-w-[1600px] mx-auto relative group">
+        <a href="products.html" class="block relative" aria-label="Khám phá bộ sưu tập Vanna's Skincare">
+          <img
+            src="images/banner.png"
+            alt="Vanna's Skincare — Vẻ đẹp cá tính, chăm da chuẩn gu"
+            class="w-full h-auto max-h-[620px] object-cover object-center block"
+          >
+          <span class="sr-only">Khám phá ngay bộ sưu tập mỹ phẩm chăm sóc da chính hãng</span>
+        </a>
+      </div>
+    </section>
+
+  
+    <section class="bg-[#F9E4EA] border-y border-[#F0CED8]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-7 sm:py-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6">
+          <div class="flex items-center gap-3.5 bg-white/70 backdrop-blur-sm rounded-2xl p-4 border border-white/80 hover:bg-white transition-colors">
+            <div class="w-12 h-12 rounded-xl bg-[#5E0B1D] text-white flex items-center justify-center shrink-0 shadow-sm">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.6-1.2a9 9 0 11-17.2 0 9 9 0 0117.2 0z"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-sans-body text-sm font-bold text-[#5E0B1D]">100% Chính hãng</h3>
+              <p class="text-xs text-[#6E565B] mt-0.5">Đầy đủ tem phụ &amp; hóa đơn VAT</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-3.5 bg-white/70 backdrop-blur-sm rounded-2xl p-4 border border-white/80 hover:bg-white transition-colors">
+            <div class="w-12 h-12 rounded-xl bg-[#5E0B1D] text-white flex items-center justify-center shrink-0 shadow-sm">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 12h11v6H3zM14 9h4l3 3v6h-7V9z"/>
+                <circle cx="7.5" cy="18.5" r="1.5"/>
+                <circle cx="17.5" cy="18.5" r="1.5"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-sans-body text-sm font-bold text-[#5E0B1D]">Freeship đơn từ 499K</h3>
+              <p class="text-xs text-[#6E565B] mt-0.5">Giao nhanh 2H nội thành TP.HCM</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-3.5 bg-white/70 backdrop-blur-sm rounded-2xl p-4 border border-white/80 hover:bg-white transition-colors">
+            <div class="w-12 h-12 rounded-xl bg-[#5E0B1D] text-white flex items-center justify-center shrink-0 shadow-sm">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l1.8 4.6L18.5 9l-4.7 1.4L12 15l-1.8-4.6L5.5 9l4.7-1.4L12 3zM5 18l.9 2.1L8 21l-2.1.9L5 24l-.9-2.1L2 21l2.1-.9L5 18z"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-sans-body text-sm font-bold text-[#5E0B1D]">Tư vấn da 1:1 miễn phí</h3>
+              <p class="text-xs text-[#6E565B] mt-0.5">Thiết kế routine riêng theo nền da</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-3.5 bg-white/70 backdrop-blur-sm rounded-2xl p-4 border border-white/80 hover:bg-white transition-colors">
+            <div class="w-12 h-12 rounded-xl bg-[#5E0B1D] text-white flex items-center justify-center shrink-0 shadow-sm">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h5M20 20v-5h-5M5.6 15.6A8 8 0 0019 12m-.6-3.6A8 8 0 005 12"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-sans-body text-sm font-bold text-[#5E0B1D]">Đổi trả trong 14 ngày</h3>
+              <p class="text-xs text-[#6E565B] mt-0.5">Hỗ trợ nhanh khi sản phẩm lỗi/vỡ</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="san-pham-noi-bat" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="inline-block text-xs font-semibold uppercase tracking-[0.18em] text-[#A33B52] bg-[#F9E4EA] px-3 py-1 rounded-full mb-3">Tuyển chọn bởi Vanna</span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-[#5E0B1D] leading-tight">Sản phẩm nổi bật</h2>
+          <p class="text-sm sm:text-base text-[#6E565B] mt-2 max-w-xl">Lọc nhanh theo nhu cầu chăm sóc da mỗi ngày — thao tác tức thì, mượt mà chỉ bằng một chạm.</p>
+        </div>
+        <a href="products.html" class="inline-flex items-center gap-2 text-sm font-semibold text-[#5E0B1D] hover:text-[#A33B52] transition-colors shrink-0">
+          <span>Xem tất cả 11 sản phẩm</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6"/>
+          </svg>
+        </a>
+      </div>
+
+     
+      <div class="css-filter-wrapper">
+        <input type="radio" name="home-cat" id="filter-all" class="css-control" checked>
+        <input type="radio" name="home-cat" id="filter-lam-sach" class="css-control">
+        <input type="radio" name="home-cat" id="filter-cap-am" class="css-control">
+        <input type="radio" name="home-cat" id="filter-chong-nang" class="css-control">
+
+        <div class="filter-controls flex flex-wrap items-center gap-2.5 sm:gap-3 mb-4">
+          <label for="filter-all" class="filter-pill inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-full text-sm font-medium">
+            <span>Tất cả</span>
+            <span class="pill-count text-xs px-2 py-0.5 rounded-full bg-[#F9E4EA] text-[#5E0B1D] font-semibold">8</span>
+          </label>
+          <label for="filter-lam-sach" class="filter-pill inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-full text-sm font-medium">
+            <span>Làm sạch</span>
+            <span class="pill-count text-xs px-2 py-0.5 rounded-full bg-[#F9E4EA] text-[#5E0B1D] font-semibold">3</span>
+          </label>
+          <label for="filter-cap-am" class="filter-pill inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-full text-sm font-medium">
+            <span>Cấp ẩm &amp; Phục hồi</span>
+            <span class="pill-count text-xs px-2 py-0.5 rounded-full bg-[#F9E4EA] text-[#5E0B1D] font-semibold">3</span>
+          </label>
+          <label for="filter-chong-nang" class="filter-pill inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-full text-sm font-medium">
+            <span>Chống nắng</span>
+            <span class="pill-count text-xs px-2 py-0.5 rounded-full bg-[#F9E4EA] text-[#5E0B1D] font-semibold">2</span>
+          </label>
+        </div>
+
+       
+        <div class="filter-status mb-8 text-xs sm:text-sm text-[#6E565B]">
+          <span class="filter-status-item status-all items-center gap-1.5">Đang hiển thị <strong class="text-[#5E0B1D]">8 sản phẩm</strong> nổi bật thuộc mọi danh mục.</span>
+          <span class="filter-status-item status-lam-sach items-center gap-1.5">Đang hiển thị <strong class="text-[#5E0B1D]">3 sản phẩm</strong> thuộc nhóm Làm sạch dịu nhẹ.</span>
+          <span class="filter-status-item status-cap-am items-center gap-1.5">Đang hiển thị <strong class="text-[#5E0B1D]">3 sản phẩm</strong> thuộc nhóm Cấp ẩm &amp; Phục hồi.</span>
+          <span class="filter-status-item status-chong-nang items-center gap-1.5">Đang hiển thị <strong class="text-[#5E0B1D]">2 sản phẩm</strong> thuộc nhóm Chống nắng bảo vệ da.</span>
+        </div>
+
+       
+        <div class="products-grid grid grid-cols-1 min-[420px]:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+
+          <!-- SP1 -->
+          <article class="product-item cat-lam-sach product-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="relative aspect-square bg-white p-2 overflow-hidden border-b border-[#F5E7EB]">
+              <span class="absolute top-3 left-3 z-10 bg-[#A33B52] text-white text-[11px] font-bold px-2.5 py-1 rounded-full shadow-sm">-15%</span>
+              <div class="absolute top-3 right-3 z-10">
+                <input type="checkbox" id="fav-home-1" class="fav-input css-control">
+                <label for="fav-home-1" class="fav-label w-9 h-9 rounded-full bg-white/95 border border-[#EBD4DC] flex items-center justify-center shadow-sm" title="Yêu thích">
+                  <svg class="heart-icon w-4 h-4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 20.5s-7.5-4.7-9.2-9.1C1.3 7.4 4.1 4 7.7 4c1.9 0 3.5 1 4.3 2.4C12.8 5 14.4 4 16.3 4c3.6 0 6.4 3.4 4.9 7.4-1.7 4.4-9.2 9.1-9.2 9.1z"/></svg>
+                </label>
+              </div>
+              <a href="sp1.html" class="block w-full h-full">
+                <img src="images/sp1.ntt.png" alt="Nước tẩy trang L'Oréal Paris Micellar Water 3-in-1" class="product-img w-full h-full object-contain p-2 bg-white">
+              </a>
+            </div>
+            <div class="p-4 flex flex-col flex-1">
+              <div class="flex items-center justify-between gap-2 text-[11px] mb-1.5">
+                <span class="uppercase tracking-wider font-semibold text-[#A33B52]">L'Oréal Paris</span>
+                <span class="px-2 py-0.5 rounded-full bg-[#F9E4EA] text-[#5E0B1D] font-medium">Làm sạch</span>
+              </div>
+              <a href="sp1.html" class="font-semibold text-sm sm:text-[15px] text-[#2A161A] hover:text-[#5E0B1D] transition-colors line-clamp-2 min-h-[2.6rem] leading-snug">
+                Nước tẩy trang L'Oréal Paris Micellar Water 3-in-1
+              </a>
+              <div class="flex items-center gap-1 mt-2 text-xs text-[#6E565B]">
+                <span class="text-amber-500">★★★★★</span>
+                <span>(412)</span>
+              </div>
+              <div class="mt-auto pt-3 flex items-end justify-between gap-2">
+                <div>
+                  <span class="block text-xs text-[#9E858B] line-through">230.000đ</span>
+                  <span class="text-base sm:text-lg font-bold text-[#A33B52]">195.000đ</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- SP2 -->
+          <article class="product-item cat-lam-sach product-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="relative aspect-square bg-white p-2 overflow-hidden border-b border-[#F5E7EB]">
+              <span class="absolute top-3 left-3 z-10 bg-[#5E0B1D] text-white text-[11px] font-bold px-2.5 py-1 rounded-full shadow-sm">Bán chạy</span>
+              <div class="absolute top-3 right-3 z-10">
+                <input type="checkbox" id="fav-home-2" class="fav-input css-control">
+                <label for="fav-home-2" class="fav-label w-9 h-9 rounded-full bg-white/95 border border-[#EBD4DC] flex items-center justify-center shadow-sm" title="Yêu thích">
+                  <svg class="heart-icon w-4 h-4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 20.5s-7.5-4.7-9.2-9.1C1.3 7.4 4.1 4 7.7 4c1.9 0 3.5 1 4.3 2.4C12.8 5 14.4 4 16.3 4c3.6 0 6.4 3.4 4.9 7.4-1.7 4.4-9.2 9.1-9.2 9.1z"/></svg>
+                </label>
+              </div>
+              <a href="sp2.html" class="block w-full h-full">
+                <img src="images/sp2.srm.png" alt="Gel rửa mặt bí đao The Cocoon 310ml" class="product-img w-full h-full object-contain p-2 bg-white">
+              </a>
+            </div>
+            <div class="p-4 flex flex-col flex-1">
+              <div class="flex items-center justify-between gap-2 text-[11px] mb-1.5">
+                <span class="uppercase tracking-wider font-semibold text-[#A33B52]">The Cocoon</span>
+                <span class="px-2 py-0.5 rounded-full bg-[#F9E4EA] text-[#5E0B1D] font-medium">Làm sạch</span>
+              </div>
+              <a href="sp2.html" class="font-semibold text-sm sm:text-[15px] text-[#2A161A] hover:text-[#5E0B1D] transition-colors line-clamp-2 min-h-[2.6rem] leading-snug">
+                Gel rửa mặt bí đao The Cocoon 310ml
+              </a>
+              <div class="flex items-center gap-1 mt-2 text-xs text-[#6E565B]">
+                <span class="text-amber-500">★★★★★</span>
+                <span>(289)</span>
+              </div>
+              <div class="mt-auto pt-3 flex items-end justify-between gap-2">
+                <div>
+                  <span class="block text-xs text-[#9E858B] line-through">295.000đ</span>
+                  <span class="text-base sm:text-lg font-bold text-[#A33B52]">265.000đ</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- SP3 -->
+          <article class="product-item cat-cap-am product-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="relative aspect-square bg-white p-2 overflow-hidden border-b border-[#F5E7EB]">
+              <span class="absolute top-3 left-3 z-10 bg-[#A33B52] text-white text-[11px] font-bold px-2.5 py-1 rounded-full shadow-sm">-13%</span>
+              <div class="absolute top-3 right-3 z-10">
+                <input type="checkbox" id="fav-home-3" class="fav-input css-control" checked>
+                <label for="fav-home-3" class="fav-label w-9 h-9 rounded-full bg-white/95 border border-[#EBD4DC] flex items-center justify-center shadow-sm" title="Yêu thích">
+                  <svg class="heart-icon w-4 h-4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 20.5s-7.5-4.7-9.2-9.1C1.3 7.4 4.1 4 7.7 4c1.9 0 3.5 1 4.3 2.4C12.8 5 14.4 4 16.3 4c3.6 0 6.4 3.4 4.9 7.4-1.7 4.4-9.2 9.1-9.2 9.1z"/></svg>
+                </label>
+              </div>
+              <a href="sp3.html" class="block w-full h-full">
+                <img src="images/sp3.xk.png" alt="Xịt dưỡng ẩm d'Alba White Truffle First Spray Serum" class="product-img w-full h-full object-contain p-2 bg-white">
+              </a>
+            </div>
+            <div class="p-4 flex flex-col flex-1">
+              <div class="flex items-center justify-between gap-2 text-[11px] mb-1.5">
+                <span class="uppercase tracking-wider font-semibold text-[#A33B52]">d'Alba</span>
+                <span class="px-2 py-0.5 rounded-full bg-[#F9E4EA] text-[#5E0B1D] font-medium">Cấp ẩm</span>
+              </div>
+              <a href="sp3.html" class="font-semibold text-sm sm:text-[15px] text-[#2A161A] hover:text-[#5E0B1D] transition-colors line-clamp-2 min-h-[2.6rem] leading-snug">
+                Xịt dưỡng ẩm d'Alba White Truffle First Spray Serum
+              </a>
+              <div class="flex items-center gap-1 mt-2 text-xs text-[#6E565B]">
+                <span class="text-amber-500">★★★★★</span>
+                <span>(196)</span>
+              </div>
+              <div class="mt-auto pt-3 flex items-end justify-between gap-2">
+                <div>
+                  <span class="block text-xs text-[#9E858B] line-through">480.000đ</span>
+                  <span class="text-base sm:text-lg font-bold text-[#A33B52]">420.000đ</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- SP4 -->
+          <article class="product-item cat-chong-nang product-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="relative aspect-square bg-white p-2 overflow-hidden border-b border-[#F5E7EB]">
+              <span class="absolute top-3 left-3 z-10 bg-[#A33B52] text-white text-[11px] font-bold px-2.5 py-1 rounded-full shadow-sm">-11%</span>
+              <div class="absolute top-3 right-3 z-10">
+                <input type="checkbox" id="fav-home-4" class="fav-input css-control">
+                <label for="fav-home-4" class="fav-label w-9 h-9 rounded-full bg-white/95 border border-[#EBD4DC] flex items-center justify-center shadow-sm" title="Yêu thích">
+                  <svg class="heart-icon w-4 h-4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 20.5s-7.5-4.7-9.2-9.1C1.3 7.4 4.1 4 7.7 4c1.9 0 3.5 1 4.3 2.4C12.8 5 14.4 4 16.3 4c3.6 0 6.4 3.4 4.9 7.4-1.7 4.4-9.2 9.1-9.2 9.1z"/></svg>
+                </label>
+              </div>
+              <a href="sp4.html" class="block w-full h-full">
+                <img src="images/sp4.kcn.png" alt="Kem chống nắng Caryophy Smart Sunscreen SPF 50+ PA+++" class="product-img w-full h-full object-contain p-2 bg-white">
+              </a>
+            </div>
+            <div class="p-4 flex flex-col flex-1">
+              <div class="flex items-center justify-between gap-2 text-[11px] mb-1.5">
+                <span class="uppercase tracking-wider font-semibold text-[#A33B52]">Caryophy</span>
+                <span class="px-2 py-0.5 rounded-full bg-[#F9E4EA] text-[#5E0B1D] font-medium">Chống nắng</span>
+              </div>
+              <a href="sp4.html" class="font-semibold text-sm sm:text-[15px] text-[#2A161A] hover:text-[#5E0B1D] transition-colors line-clamp-2 min-h-[2.6rem] leading-snug">
+                Kem chống nắng Caryophy Smart Sunscreen SPF 50+ PA+++
+              </a>
+              <div class="flex items-center gap-1 mt-2 text-xs text-[#6E565B]">
+                <span class="text-amber-500">★★★★★</span>
+                <span>(245)</span>
+              </div>
+              <div class="mt-auto pt-3 flex items-end justify-between gap-2">
+                <div>
+                  <span class="block text-xs text-[#9E858B] line-through">350.000đ</span>
+                  <span class="text-base sm:text-lg font-bold text-[#A33B52]">310.000đ</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- SP6 -->
+          <article class="product-item cat-cap-am product-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="relative aspect-square bg-white p-2 overflow-hidden border-b border-[#F5E7EB]">
+              <span class="absolute top-3 left-3 z-10 bg-[#5E0B1D] text-white text-[11px] font-bold px-2.5 py-1 rounded-full shadow-sm">Top 1 HA</span>
+              <div class="absolute top-3 right-3 z-10">
+                <input type="checkbox" id="fav-home-5" class="fav-input css-control">
+                <label for="fav-home-5" class="fav-label w-9 h-9 rounded-full bg-white/95 border border-[#EBD4DC] flex items-center justify-center shadow-sm" title="Yêu thích">
+                  <svg class="heart-icon w-4 h-4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 20.5s-7.5-4.7-9.2-9.1C1.3 7.4 4.1 4 7.7 4c1.9 0 3.5 1 4.3 2.4C12.8 5 14.4 4 16.3 4c3.6 0 6.4 3.4 4.9 7.4-1.7 4.4-9.2 9.1-9.2 9.1z"/></svg>
+                </label>
+              </div>
+              <a href="sp6.html" class="block w-full h-full">
+                <img src="images/sp6.sserum.png" alt="Serum Torriden Dive-In 50ml" class="product-img w-full h-full object-contain p-2 bg-white">
+              </a>
+            </div>
+            <div class="p-4 flex flex-col flex-1">
+              <div class="flex items-center justify-between gap-2 text-[11px] mb-1.5">
+                <span class="uppercase tracking-wider font-semibold text-[#A33B52]">Torriden</span>
+                <span class="px-2 py-0.5 rounded-full bg-[#F9E4EA] text-[#5E0B1D] font-medium">Cấp ẩm</span>
+              </div>
+              <a href="sp6.html" class="font-semibold text-sm sm:text-[15px] text-[#2A161A] hover:text-[#5E0B1D] transition-colors line-clamp-2 min-h-[2.6rem] leading-snug">
+                Serum Torriden Dive-In 50ml
+              </a>
+              <div class="flex items-center gap-1 mt-2 text-xs text-[#6E565B]">
+                <span class="text-amber-500">★★★★★</span>
+                <span>(328)</span>
+              </div>
+              <div class="mt-auto pt-3 flex items-end justify-between gap-2">
+                <div>
+                  <span class="block text-xs text-[#9E858B] line-through">450.000đ</span>
+                  <span class="text-base sm:text-lg font-bold text-[#A33B52]">385.000đ</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- SP7 -->
+          <article class="product-item cat-lam-sach product-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="relative aspect-square bg-white p-2 overflow-hidden border-b border-[#F5E7EB]">
+              <span class="absolute top-3 left-3 z-10 bg-[#A33B52] text-white text-[11px] font-bold px-2.5 py-1 rounded-full shadow-sm">-14%</span>
+              <div class="absolute top-3 right-3 z-10">
+                <input type="checkbox" id="fav-home-6" class="fav-input css-control">
+                <label for="fav-home-6" class="fav-label w-9 h-9 rounded-full bg-white/95 border border-[#EBD4DC] flex items-center justify-center shadow-sm" title="Yêu thích">
+                  <svg class="heart-icon w-4 h-4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 20.5s-7.5-4.7-9.2-9.1C1.3 7.4 4.1 4 7.7 4c1.9 0 3.5 1 4.3 2.4C12.8 5 14.4 4 16.3 4c3.6 0 6.4 3.4 4.9 7.4-1.7 4.4-9.2 9.1-9.2 9.1z"/></svg>
+                </label>
+              </div>
+              <a href="sp7.html" class="block w-full h-full">
+                <img src="images/sp1.1.ntt.png" alt="Nước tẩy trang DrCeutics Gentle Olive 500ml" class="product-img w-full h-full object-contain p-2 bg-white">
+              </a>
+            </div>
+            <div class="p-4 flex flex-col flex-1">
+              <div class="flex items-center justify-between gap-2 text-[11px] mb-1.5">
+                <span class="uppercase tracking-wider font-semibold text-[#A33B52]">DrCeutics</span>
+                <span class="px-2 py-0.5 rounded-full bg-[#F9E4EA] text-[#5E0B1D] font-medium">Làm sạch</span>
+              </div>
+              <a href="sp7.html" class="font-semibold text-sm sm:text-[15px] text-[#2A161A] hover:text-[#5E0B1D] transition-colors line-clamp-2 min-h-[2.6rem] leading-snug">
+                Nước tẩy trang DrCeutics Gentle Olive 500ml
+              </a>
+              <div class="flex items-center gap-1 mt-2 text-xs text-[#6E565B]">
+                <span class="text-amber-500">★★★★★</span>
+                <span>(164)</span>
+              </div>
+              <div class="mt-auto pt-3 flex items-end justify-between gap-2">
+                <div>
+                  <span class="block text-xs text-[#9E858B] line-through">220.000đ</span>
+                  <span class="text-base sm:text-lg font-bold text-[#A33B52]">189.000đ</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- SP8 -->
+          <article class="product-item cat-chong-nang product-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="relative aspect-square bg-white p-2 overflow-hidden border-b border-[#F5E7EB]">
+              <span class="absolute top-3 left-3 z-10 bg-[#5E0B1D] text-white text-[11px] font-bold px-2.5 py-1 rounded-full shadow-sm">Mới về</span>
+              <div class="absolute top-3 right-3 z-10">
+                <input type="checkbox" id="fav-home-7" class="fav-input css-control">
+                <label for="fav-home-7" class="fav-label w-9 h-9 rounded-full bg-white/95 border border-[#EBD4DC] flex items-center justify-center shadow-sm" title="Yêu thích">
+                  <svg class="heart-icon w-4 h-4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 20.5s-7.5-4.7-9.2-9.1C1.3 7.4 4.1 4 7.7 4c1.9 0 3.5 1 4.3 2.4C12.8 5 14.4 4 16.3 4c3.6 0 6.4 3.4 4.9 7.4-1.7 4.4-9.2 9.1-9.2 9.1z"/></svg>
+                </label>
+              </div>
+              <a href="sp8.html" class="block w-full h-full">
+                <img src="images/sp4.1.kcn.png" alt="Kem chống nắng d'Alba UV Essence Tone-Up" class="product-img w-full h-full object-contain p-2 bg-white">
+              </a>
+            </div>
+            <div class="p-4 flex flex-col flex-1">
+              <div class="flex items-center justify-between gap-2 text-[11px] mb-1.5">
+                <span class="uppercase tracking-wider font-semibold text-[#A33B52]">d'Alba</span>
+                <span class="px-2 py-0.5 rounded-full bg-[#F9E4EA] text-[#5E0B1D] font-medium">Chống nắng</span>
+              </div>
+              <a href="sp8.html" class="font-semibold text-sm sm:text-[15px] text-[#2A161A] hover:text-[#5E0B1D] transition-colors line-clamp-2 min-h-[2.6rem] leading-snug">
+                Kem chống nắng d'Alba UV Essence Tone-Up
+              </a>
+              <div class="flex items-center gap-1 mt-2 text-xs text-[#6E565B]">
+                <span class="text-amber-500">★★★★★</span>
+                <span>(218)</span>
+              </div>
+              <div class="mt-auto pt-3 flex items-end justify-between gap-2">
+                <div>
+                  <span class="block text-xs text-[#9E858B] line-through">520.000đ</span>
+                  <span class="text-base sm:text-lg font-bold text-[#A33B52]">460.000đ</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- SP10 -->
+          <article class="product-item cat-cap-am product-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="relative aspect-square bg-white p-2 overflow-hidden border-b border-[#F5E7EB]">
+              <span class="absolute top-3 left-3 z-10 bg-[#A33B52] text-white text-[11px] font-bold px-2.5 py-1 rounded-full shadow-sm">-12%</span>
+              <div class="absolute top-3 right-3 z-10">
+                <input type="checkbox" id="fav-home-8" class="fav-input css-control">
+                <label for="fav-home-8" class="fav-label w-9 h-9 rounded-full bg-white/95 border border-[#EBD4DC] flex items-center justify-center shadow-sm" title="Yêu thích">
+                  <svg class="heart-icon w-4 h-4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 20.5s-7.5-4.7-9.2-9.1C1.3 7.4 4.1 4 7.7 4c1.9 0 3.5 1 4.3 2.4C12.8 5 14.4 4 16.3 4c3.6 0 6.4 3.4 4.9 7.4-1.7 4.4-9.2 9.1-9.2 9.1z"/></svg>
+                </label>
+              </div>
+              <a href="sp10.html" class="block w-full h-full">
+                <img src="images/sp6.1.sserum.png" alt="Serum Abib Heartleaf TECA Capsule" class="product-img w-full h-full object-contain p-2 bg-white">
+              </a>
+            </div>
+            <div class="p-4 flex flex-col flex-1">
+              <div class="flex items-center justify-between gap-2 text-[11px] mb-1.5">
+                <span class="uppercase tracking-wider font-semibold text-[#A33B52]">Abib</span>
+                <span class="px-2 py-0.5 rounded-full bg-[#F9E4EA] text-[#5E0B1D] font-medium">Cấp ẩm</span>
+              </div>
+              <a href="sp10.html" class="font-semibold text-sm sm:text-[15px] text-[#2A161A] hover:text-[#5E0B1D] transition-colors line-clamp-2 min-h-[2.6rem] leading-snug">
+                Serum Abib Heartleaf TECA Capsule
+              </a>
+              <div class="flex items-center gap-1 mt-2 text-xs text-[#6E565B]">
+                <span class="text-amber-500">★★★★★</span>
+                <span>(142)</span>
+              </div>
+              <div class="mt-auto pt-3 flex items-end justify-between gap-2">
+                <div>
+                  <span class="block text-xs text-[#9E858B] line-through">450.000đ</span>
+                  <span class="text-base sm:text-lg font-bold text-[#A33B52]">395.000đ</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="bg-white border-y border-[#F0DCE2] py-14 sm:py-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <span class="inline-block text-xs font-semibold uppercase tracking-[0.18em] text-[#5E0B1D] bg-[#F9E4EA] px-3 py-1 rounded-full mb-3">Yêu thích nhất tháng</span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-[#5E0B1D]">Sản phẩm bán chạy</h2>
+          <p class="text-sm sm:text-base text-[#6E565B] mt-2">Những cái tên luôn cháy hàng tại Vanna's Skincare nhờ hiệu quả rõ rệt và độ lành tính cao.</p>
+        </div>
+
+        <div class="grid grid-cols-1 min-[420px]:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+          <!-- Best 1 -->
+          <article class="product-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="relative aspect-square bg-white p-2 overflow-hidden border-b border-[#F5E7EB]">
+              <span class="absolute top-3 left-3 z-10 bg-[#5E0B1D] text-white text-xs font-bold px-2.5 py-1 rounded-full shadow-sm">#1 Bán chạy</span>
+              <div class="absolute top-3 right-3 z-10">
+                <input type="checkbox" id="fav-best-1" class="fav-input css-control">
+                <label for="fav-best-1" class="fav-label w-9 h-9 rounded-full bg-white/95 border border-[#EBD4DC] flex items-center justify-center shadow-sm">
+                  <svg class="heart-icon w-4 h-4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 20.5s-7.5-4.7-9.2-9.1C1.3 7.4 4.1 4 7.7 4c1.9 0 3.5 1 4.3 2.4C12.8 5 14.4 4 16.3 4c3.6 0 6.4 3.4 4.9 7.4-1.7 4.4-9.2 9.1-9.2 9.1z"/></svg>
+                </label>
+              </div>
+              <a href="sp6.html" class="block w-full h-full">
+                <img src="images/sp6.sserum.png" alt="Serum Torriden Dive-In 50ml" class="product-img w-full h-full object-contain p-2 bg-white">
+              </a>
+            </div>
+            <div class="p-4 flex flex-col flex-1">
+              <p class="text-[11px] uppercase tracking-wider font-semibold text-[#A33B52] mb-1">Torriden</p>
+              <a href="sp6.html" class="font-semibold text-sm sm:text-[15px] hover:text-[#5E0B1D] line-clamp-2 min-h-[2.6rem] leading-snug">Serum Torriden Dive-In 50ml</a>
+              <p class="text-xs text-[#6E565B] mt-2">Đã bán <strong class="text-[#5E0B1D]">2.4K+</strong></p>
+              <div class="mt-auto pt-3 flex items-center justify-between">
+                <span class="text-base sm:text-lg font-bold text-[#A33B52]">385.000đ</span>
+                <a href="sp6.html" class="text-xs font-semibold text-[#5E0B1D] hover:underline">Chi tiết →</a>
+              </div>
+            </div>
+          </article>
+
+          
+          <article class="product-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="relative aspect-square bg-white p-2 overflow-hidden border-b border-[#F5E7EB]">
+              <span class="absolute top-3 left-3 z-10 bg-[#5E0B1D] text-white text-xs font-bold px-2.5 py-1 rounded-full shadow-sm">#2 Bán chạy</span>
+              <div class="absolute top-3 right-3 z-10">
+                <input type="checkbox" id="fav-best-2" class="fav-input css-control">
+                <label for="fav-best-2" class="fav-label w-9 h-9 rounded-full bg-white/95 border border-[#EBD4DC] flex items-center justify-center shadow-sm">
+                  <svg class="heart-icon w-4 h-4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 20.5s-7.5-4.7-9.2-9.1C1.3 7.4 4.1 4 7.7 4c1.9 0 3.5 1 4.3 2.4C12.8 5 14.4 4 16.3 4c3.6 0 6.4 3.4 4.9 7.4-1.7 4.4-9.2 9.1-9.2 9.1z"/></svg>
+                </label>
+              </div>
+              <a href="sp1.html" class="block w-full h-full">
+                <img src="images/sp1.ntt.png" alt="Nước tẩy trang L'Oréal Paris Micellar Water 3-in-1" class="product-img w-full h-full object-contain p-2 bg-white">
+              </a>
+            </div>
+            <div class="p-4 flex flex-col flex-1">
+              <p class="text-[11px] uppercase tracking-wider font-semibold text-[#A33B52] mb-1">L'Oréal Paris</p>
+              <a href="sp1.html" class="font-semibold text-sm sm:text-[15px] hover:text-[#5E0B1D] line-clamp-2 min-h-[2.6rem] leading-snug">Nước tẩy trang L'Oréal Paris Micellar Water 3-in-1</a>
+              <p class="text-xs text-[#6E565B] mt-2">Đã bán <strong class="text-[#5E0B1D]">1.9K+</strong></p>
+              <div class="mt-auto pt-3 flex items-center justify-between">
+                <span class="text-base sm:text-lg font-bold text-[#A33B52]">195.000đ</span>
+                <a href="sp1.html" class="text-xs font-semibold text-[#5E0B1D] hover:underline">Chi tiết →</a>
+              </div>
+            </div>
+          </article>
+
+          
+          <article class="product-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="relative aspect-square bg-white p-2 overflow-hidden border-b border-[#F5E7EB]">
+              <span class="absolute top-3 left-3 z-10 bg-[#A33B52] text-white text-xs font-bold px-2.5 py-1 rounded-full shadow-sm">#3 Bán chạy</span>
+              <div class="absolute top-3 right-3 z-10">
+                <input type="checkbox" id="fav-best-3" class="fav-input css-control">
+                <label for="fav-best-3" class="fav-label w-9 h-9 rounded-full bg-white/95 border border-[#EBD4DC] flex items-center justify-center shadow-sm">
+                  <svg class="heart-icon w-4 h-4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 20.5s-7.5-4.7-9.2-9.1C1.3 7.4 4.1 4 7.7 4c1.9 0 3.5 1 4.3 2.4C12.8 5 14.4 4 16.3 4c3.6 0 6.4 3.4 4.9 7.4-1.7 4.4-9.2 9.1-9.2 9.1z"/></svg>
+                </label>
+              </div>
+              <a href="sp8.html" class="block w-full h-full">
+                <img src="images/sp4.1.kcn.png" alt="Kem chống nắng d'Alba UV Essence Tone-Up" class="product-img w-full h-full object-contain p-2 bg-white">
+              </a>
+            </div>
+            <div class="p-4 flex flex-col flex-1">
+              <p class="text-[11px] uppercase tracking-wider font-semibold text-[#A33B52] mb-1">d'Alba</p>
+              <a href="sp8.html" class="font-semibold text-sm sm:text-[15px] hover:text-[#5E0B1D] line-clamp-2 min-h-[2.6rem] leading-snug">Kem chống nắng d'Alba UV Essence Tone-Up</a>
+              <p class="text-xs text-[#6E565B] mt-2">Đã bán <strong class="text-[#5E0B1D]">1.5K+</strong></p>
+              <div class="mt-auto pt-3 flex items-center justify-between">
+                <span class="text-base sm:text-lg font-bold text-[#A33B52]">460.000đ</span>
+                <a href="sp8.html" class="text-xs font-semibold text-[#5E0B1D] hover:underline">Chi tiết →</a>
+              </div>
+            </div>
+          </article>
+
+         
+          <article class="product-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="relative aspect-square bg-white p-2 overflow-hidden border-b border-[#F5E7EB]">
+              <span class="absolute top-3 left-3 z-10 bg-[#A33B52] text-white text-xs font-bold px-2.5 py-1 rounded-full shadow-sm">#4 Bán chạy</span>
+              <div class="absolute top-3 right-3 z-10">
+                <input type="checkbox" id="fav-best-4" class="fav-input css-control">
+                <label for="fav-best-4" class="fav-label w-9 h-9 rounded-full bg-white/95 border border-[#EBD4DC] flex items-center justify-center shadow-sm">
+                  <svg class="heart-icon w-4 h-4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 20.5s-7.5-4.7-9.2-9.1C1.3 7.4 4.1 4 7.7 4c1.9 0 3.5 1 4.3 2.4C12.8 5 14.4 4 16.3 4c3.6 0 6.4 3.4 4.9 7.4-1.7 4.4-9.2 9.1-9.2 9.1z"/></svg>
+                </label>
+              </div>
+              <a href="sp9.html" class="block w-full h-full">
+                <img src="images/sp2.1.srm.png" alt="Gel rửa mặt La Roche-Posay Effaclar 200ml" class="product-img w-full h-full object-contain p-2 bg-white">
+              </a>
+            </div>
+            <div class="p-4 flex flex-col flex-1">
+              <p class="text-[11px] uppercase tracking-wider font-semibold text-[#A33B52] mb-1">La Roche-Posay</p>
+              <a href="sp9.html" class="font-semibold text-sm sm:text-[15px] hover:text-[#5E0B1D] line-clamp-2 min-h-[2.6rem] leading-snug">Gel rửa mặt La Roche-Posay Effaclar 200ml</a>
+              <p class="text-xs text-[#6E565B] mt-2">Đã bán <strong class="text-[#5E0B1D]">1.3K+</strong></p>
+              <div class="mt-auto pt-3 flex items-center justify-between">
+                <span class="text-base sm:text-lg font-bold text-[#A33B52]">350.000đ</span>
+                <a href="sp9.html" class="text-xs font-semibold text-[#5E0B1D] hover:underline">Chi tiết →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="routine-goi-y" class="bg-blush-editorial py-14 sm:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="inline-block text-xs font-semibold uppercase tracking-[0.18em] text-[#5E0B1D] bg-white/85 px-3.5 py-1 rounded-full mb-3 border border-[#EBD4DC]">Tối giản · Hiệu quả · Chuẩn khoa học</span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-[#5E0B1D]">Gợi ý Routine 3 bước chuẩn gu</h2>
+          <p class="text-sm sm:text-base text-[#5E3A42] mt-2">Không cần 10 bước cầu kỳ — chỉ 3 bước cốt lõi mỗi sáng và tối để nền da khỏe, căng bóng và rạng rỡ.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 relative">
+         
+          <div class="bg-white rounded-3xl p-6 border border-[#EBD4DC] shadow-sm hover:shadow-lg transition-shadow flex flex-col">
+            <div class="flex items-center justify-between mb-4">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-[#5E0B1D] text-white font-serif-display font-bold text-lg">01</span>
+              <span class="text-xs font-semibold uppercase tracking-wider text-[#A33B52] bg-[#F9E4EA] px-3 py-1 rounded-full">Bước Làm sạch</span>
+            </div>
+            <div class="aspect-square bg-white p-2 rounded-2xl border border-[#F5E7EB] mb-4">
+              <img src="images/sp2.srm.png" alt="Gel rửa mặt bí đao The Cocoon 310ml" class="w-full h-full object-contain p-2 bg-white">
+            </div>
+            <h3 class="text-xl font-bold text-[#5E0B1D]">Làm sạch sâu dịu nhẹ</h3>
+            <p class="text-sm text-[#6E565B] mt-2 leading-relaxed">Cuốn trôi bụi mịn, dầu thừa và cặn trang điểm mà vẫn giữ trọn độ ẩm tự nhiên cho hàng rào bảo vệ da.</p>
+            <div class="mt-auto pt-4 border-t border-[#F5E7EB] flex items-center justify-between">
+              <span class="text-xs font-medium text-[#6E565B]">The Cocoon 310ml</span>
+              <span class="text-base font-bold text-[#A33B52]">265.000đ</span>
+            </div>
+          </div>
+
+          
+          <div class="bg-white rounded-3xl p-6 border-2 border-[#5E0B1D]/20 shadow-md hover:shadow-xl transition-shadow flex flex-col md:-translate-y-3">
+            <div class="flex items-center justify-between mb-4">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-[#5E0B1D] text-white font-serif-display font-bold text-lg">02</span>
+              <span class="text-xs font-semibold uppercase tracking-wider text-white bg-[#A33B52] px-3 py-1 rounded-full">Bước Trọng tâm</span>
+            </div>
+            <div class="aspect-square bg-white p-2 rounded-2xl border border-[#F5E7EB] mb-4">
+              <img src="images/sp6.sserum.png" alt="Serum Torriden Dive-In 50ml" class="w-full h-full object-contain p-2 bg-white">
+            </div>
+            <h3 class="text-xl font-bold text-[#5E0B1D]">Cấp ẩm &amp; Phục hồi</h3>
+            <p class="text-sm text-[#6E565B] mt-2 leading-relaxed">5 tầng Hyaluronic Acid phân tử thấp kết hợp Vitamin B5 giúp làm dịu tức thì, bơm ẩm căng mọng từ sâu bên trong.</p>
+            <div class="mt-auto pt-4 border-t border-[#F5E7EB] flex items-center justify-between">
+              <span class="text-xs font-medium text-[#6E565B]">Torriden Dive-In 50ml</span>
+              <span class="text-base font-bold text-[#A33B52]">385.000đ</span>
+            </div>
+          </div>
+
+          
+          <div class="bg-white rounded-3xl p-6 border border-[#EBD4DC] shadow-sm hover:shadow-lg transition-shadow flex flex-col">
+            <div class="flex items-center justify-between mb-4">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-[#5E0B1D] text-white font-serif-display font-bold text-lg">03</span>
+              <span class="text-xs font-semibold uppercase tracking-wider text-[#A33B52] bg-[#F9E4EA] px-3 py-1 rounded-full">Bước Bảo vệ</span>
+            </div>
+            <div class="aspect-square bg-white p-2 rounded-2xl border border-[#F5E7EB] mb-4">
+              <img src="images/sp4.kcn.png" alt="Kem chống nắng Caryophy Smart Sunscreen SPF 50+ PA+++" class="w-full h-full object-contain p-2 bg-white">
+            </div>
+            <h3 class="text-xl font-bold text-[#5E0B1D]">Chống nắng mỗi sáng</h3>
+            <p class="text-sm text-[#6E565B] mt-2 leading-relaxed">Lá chắn SPF 50+ PA+++ bảo vệ da khỏi tia UVA/UVB, giảm nguy cơ sạm nám và lão hóa sớm suốt cả ngày dài.</p>
+            <div class="mt-auto pt-4 border-t border-[#F5E7EB] flex items-center justify-between">
+              <span class="text-xs font-medium text-[#6E565B]">Caryophy 50ml</span>
+              <span class="text-base font-bold text-[#A33B52]">310.000đ</span>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="mt-10 bg-[#5E0B1D] text-white rounded-3xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
+          <div class="text-center md:text-left">
+            <span class="inline-block text-xs uppercase tracking-widest text-[#F9E4EA] font-semibold mb-1.5">Ưu đãi Combo trọn bộ 3 bước</span>
+            <h3 class="text-2xl sm:text-3xl font-bold">Tiết kiệm ngay 100.000đ + Freeship toàn quốc</h3>
+            <p class="text-sm text-white/80 mt-1">Tổng giá lẻ <span class="line-through">960.000đ</span> · Giá combo đặc biệt <strong class="text-[#F9E4EA] text-lg">860.000đ</strong></p>
+          </div>
+          <label for="combo-modal-toggle" class="shrink-0 h-12 px-7 rounded-full bg-white text-[#5E0B1D] font-bold text-sm hover:bg-[#F9E4EA] transition-colors inline-flex items-center gap-2 shadow-md cursor-pointer">
+            <span>Đặt Combo 3 bước ngay</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6"/>
+            </svg>
+          </label>
+        </div>
+      </div>
+    </section>
+
+   
+    <section id="mini-quiz" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="inline-block text-xs font-semibold uppercase tracking-[0.18em] text-[#A33B52] bg-[#F9E4EA] px-3.5 py-1 rounded-full mb-3">Mini-quiz 10 giây</span>
+        <h2 class="text-3xl sm:text-4xl font-bold text-[#5E0B1D]">Chọn sản phẩm chuẩn theo loại da của bạn</h2>
+        <p class="text-sm sm:text-base text-[#6E565B] mt-2">Hãy chọn tình trạng da gần nhất với bạn hiện tại để Vanna gợi ý bộ đôi/bộ ba phù hợp nhất.</p>
+      </div>
+
+      <div class="bg-white border border-[#EBD4DC] rounded-3xl p-5 sm:p-8 shadow-sm">
+        <input type="radio" name="skin-quiz" id="quiz-oily" class="css-control" checked>
+        <input type="radio" name="skin-quiz" id="quiz-dry" class="css-control">
+        <input type="radio" name="skin-quiz" id="quiz-sensitive" class="css-control">
+        <input type="radio" name="skin-quiz" id="quiz-dull" class="css-control">
+
+        <p class="text-xs font-bold uppercase tracking-[0.16em] text-[#5E0B1D] mb-4">Bước 1 · Da của bạn thuộc nhóm nào?</p>
+
+       
+        <div class="quiz-options grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 mb-8">
+          <label for="quiz-oily" class="quiz-option-card rounded-2xl p-4 flex items-start gap-3">
+            <div class="quiz-icon-wrap w-10 h-10 rounded-xl bg-[#F9E4EA] text-[#5E0B1D] flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3s6 6.8 6 11a6 6 0 11-12 0c0-4.2 6-11 6-11z"/>
+              </svg>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-bold text-sm">Da dầu / Mụn</span>
+                <span class="quiz-radio-dot w-4 h-4 rounded-full shrink-0"></span>
+              </div>
+              <p class="quiz-sub text-xs text-[#6E565B] mt-1">Bóng nhờn vùng chữ T, dễ bít tắc lỗ chân lông</p>
+            </div>
+          </label>
+
+          <label for="quiz-dry" class="quiz-option-card rounded-2xl p-4 flex items-start gap-3">
+            <div class="quiz-icon-wrap w-10 h-10 rounded-xl bg-[#F9E4EA] text-[#5E0B1D] flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 2v4m0 12v4M4.9 4.9l2.8 2.8m8.6 8.6l2.8 2.8M2 12h4m12 0h4M4.9 19.1l2.8-2.8m8.6-8.6l2.8-2.8"/>
+              </svg>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-bold text-sm">Da khô / Thiếu ẩm</span>
+                <span class="quiz-radio-dot w-4 h-4 rounded-full shrink-0"></span>
+              </div>
+              <p class="quiz-sub text-xs text-[#6E565B] mt-1">Căng rát sau khi rửa mặt, dễ mốc lớp trang điểm</p>
+            </div>
+          </label>
+
+          <label for="quiz-sensitive" class="quiz-option-card rounded-2xl p-4 flex items-start gap-3">
+            <div class="quiz-icon-wrap w-10 h-10 rounded-xl bg-[#F9E4EA] text-[#5E0B1D] flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-4.5-9-9c-1.5-3.5 1-7 4.5-7 2 0 3.5 1.1 4.5 2.6C13 6.1 14.5 5 16.5 5 20 5 22.5 8.5 21 12c-2 4.5-9 9-9 9z"/>
+              </svg>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-bold text-sm">Da nhạy cảm</span>
+                <span class="quiz-radio-dot w-4 h-4 rounded-full shrink-0"></span>
+              </div>
+              <p class="quiz-sub text-xs text-[#6E565B] mt-1">Dễ ửng đỏ, châm chích khi đổi thời tiết hoặc mỹ phẩm</p>
+            </div>
+          </label>
+
+          <label for="quiz-dull" class="quiz-option-card rounded-2xl p-4 flex items-start gap-3">
+            <div class="quiz-icon-wrap w-10 h-10 rounded-xl bg-[#F9E4EA] text-[#5E0B1D] flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l1.9 5.3L19 10l-5.1 1.7L12 17l-1.9-5.3L5 10l5.1-1.7L12 3z"/>
+              </svg>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-bold text-sm">Da xỉn màu</span>
+                <span class="quiz-radio-dot w-4 h-4 rounded-full shrink-0"></span>
+              </div>
+              <p class="quiz-sub text-xs text-[#6E565B] mt-1">Thiếu sức sống, muốn da sáng mịn &amp; nâng tông tự nhiên</p>
+            </div>
+          </label>
+        </div>
+
+        
+        <div class="quiz-results">
+      
+          <div class="quiz-result-panel result-oily rounded-2xl bg-[#FCF0F3] border border-[#F0DCE2] p-5 sm:p-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+              <div class="lg:col-span-4 space-y-3">
+                <span class="inline-block text-xs font-bold uppercase tracking-wider text-white bg-[#5E0B1D] px-3 py-1 rounded-full">Gợi ý cho Da dầu / Mụn</span>
+                <h3 class="text-2xl font-bold text-[#5E0B1D]">Kiềm dầu thông thoáng, ngừa mụn ẩn</h3>
+                <p class="text-sm text-[#5E3A42] leading-relaxed">Ưu tiên sữa rửa mặt độ pH cân bằng chứa kẽm PCA hoặc bí đao, kết hợp cấp ẩm nhẹ dạng gel và chống nắng ráo mịn không gây bí da.</p>
+                <a href="products.html" class="btn-wine inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold mt-1">Xem toàn bộ danh mục</a>
+              </div>
+              <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <a href="sp9.html" class="bg-white rounded-2xl p-3 border border-[#EBD4DC] hover:border-[#5E0B1D] transition-all flex flex-col">
+                  <div class="aspect-square bg-white p-2 mb-2"><img src="images/sp2.1.srm.png" alt="La Roche-Posay Effaclar" class="w-full h-full object-contain p-2 bg-white"></div>
+                  <p class="text-xs font-semibold text-[#2A161A] line-clamp-2">Gel rửa mặt La Roche-Posay Effaclar 200ml</p>
+                  <span class="text-sm font-bold text-[#A33B52] mt-1">350.000đ</span>
+                </a>
+                <a href="sp2.html" class="bg-white rounded-2xl p-3 border border-[#EBD4DC] hover:border-[#5E0B1D] transition-all flex flex-col">
+                  <div class="aspect-square bg-white p-2 mb-2"><img src="images/sp2.srm.png" alt="The Cocoon" class="w-full h-full object-contain p-2 bg-white"></div>
+                  <p class="text-xs font-semibold text-[#2A161A] line-clamp-2">Gel rửa mặt bí đao The Cocoon 310ml</p>
+                  <span class="text-sm font-bold text-[#A33B52] mt-1">265.000đ</span>
+                </a>
+                <a href="sp4.html" class="bg-white rounded-2xl p-3 border border-[#EBD4DC] hover:border-[#5E0B1D] transition-all flex flex-col">
+                  <div class="aspect-square bg-white p-2 mb-2"><img src="images/sp4.kcn.png" alt="Caryophy Smart Sunscreen" class="w-full h-full object-contain p-2 bg-white"></div>
+                  <p class="text-xs font-semibold text-[#2A161A] line-clamp-2">Kem chống nắng Caryophy Smart Sunscreen</p>
+                  <span class="text-sm font-bold text-[#A33B52] mt-1">310.000đ</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          
+          <div class="quiz-result-panel result-dry rounded-2xl bg-[#FCF0F3] border border-[#F0DCE2] p-5 sm:p-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+              <div class="lg:col-span-4 space-y-3">
+                <span class="inline-block text-xs font-bold uppercase tracking-wider text-white bg-[#5E0B1D] px-3 py-1 rounded-full">Gợi ý cho Da khô / Thiếu ẩm</span>
+                <h3 class="text-2xl font-bold text-[#5E0B1D]">Bơm ẩm đa tầng, căng bóng cả ngày</h3>
+                <p class="text-sm text-[#5E3A42] leading-relaxed">Kết hợp tẩy trang giàu dưỡng chất, serum HA đa phân tử và xịt khoáng nấm truffle trắng để khóa ẩm tức thì cho làn da mềm mượt.</p>
+                <a href="products.html" class="btn-wine inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold mt-1">Xem toàn bộ danh mục</a>
+              </div>
+              <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <a href="sp7.html" class="bg-white rounded-2xl p-3 border border-[#EBD4DC] hover:border-[#5E0B1D] transition-all flex flex-col">
+                  <div class="aspect-square bg-white p-2 mb-2"><img src="images/sp1.1.ntt.png" alt="DrCeutics Gentle Olive" class="w-full h-full object-contain p-2 bg-white"></div>
+                  <p class="text-xs font-semibold text-[#2A161A] line-clamp-2">Nước tẩy trang DrCeutics Gentle Olive 500ml</p>
+                  <span class="text-sm font-bold text-[#A33B52] mt-1">189.000đ</span>
+                </a>
+                <a href="sp6.html" class="bg-white rounded-2xl p-3 border border-[#EBD4DC] hover:border-[#5E0B1D] transition-all flex flex-col">
+                  <div class="aspect-square bg-white p-2 mb-2"><img src="images/sp6.sserum.png" alt="Torriden Dive-In Serum" class="w-full h-full object-contain p-2 bg-white"></div>
+                  <p class="text-xs font-semibold text-[#2A161A] line-clamp-2">Serum Torriden Dive-In 50ml</p>
+                  <span class="text-sm font-bold text-[#A33B52] mt-1">385.000đ</span>
+                </a>
+                <a href="sp3.html" class="bg-white rounded-2xl p-3 border border-[#EBD4DC] hover:border-[#5E0B1D] transition-all flex flex-col">
+                  <div class="aspect-square bg-white p-2 mb-2"><img src="images/sp3.xk.png" alt="d'Alba White Truffle First Spray Serum" class="w-full h-full object-contain p-2 bg-white"></div>
+                  <p class="text-xs font-semibold text-[#2A161A] line-clamp-2">Xịt dưỡng ẩm d'Alba First Spray Serum</p>
+                  <span class="text-sm font-bold text-[#A33B52] mt-1">420.000đ</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+       
+          <div class="quiz-result-panel result-sensitive rounded-2xl bg-[#FCF0F3] border border-[#F0DCE2] p-5 sm:p-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+              <div class="lg:col-span-4 space-y-3">
+                <span class="inline-block text-xs font-bold uppercase tracking-wider text-white bg-[#5E0B1D] px-3 py-1 rounded-full">Gợi ý cho Da nhạy cảm</span>
+                <h3 class="text-2xl font-bold text-[#5E0B1D]">Làm dịu ửng đỏ, phục hồi màng da</h3>
+                <p class="text-sm text-[#5E3A42] leading-relaxed">Công thức tối giản không cồn khô, không hương liệu gắt — giàu diếp cá (Heartleaf), TECA và HA dịu nhẹ giúp da êm ái trở lại.</p>
+                <a href="products.html" class="btn-wine inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold mt-1">Xem toàn bộ danh mục</a>
+              </div>
+              <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <a href="sp1.html" class="bg-white rounded-2xl p-3 border border-[#EBD4DC] hover:border-[#5E0B1D] transition-all flex flex-col">
+                  <div class="aspect-square bg-white p-2 mb-2"><img src="images/sp1.ntt.png" alt="L'Oréal Micellar Water" class="w-full h-full object-contain p-2 bg-white"></div>
+                  <p class="text-xs font-semibold text-[#2A161A] line-clamp-2">Nước tẩy trang L'Oréal Paris Micellar Water</p>
+                  <span class="text-sm font-bold text-[#A33B52] mt-1">195.000đ</span>
+                </a>
+                <a href="sp10.html" class="bg-white rounded-2xl p-3 border border-[#EBD4DC] hover:border-[#5E0B1D] transition-all flex flex-col">
+                  <div class="aspect-square bg-white p-2 mb-2"><img src="images/sp6.1.sserum.png" alt="Serum Abib Heartleaf TECA Capsule" class="w-full h-full object-contain p-2 bg-white"></div>
+                  <p class="text-xs font-semibold text-[#2A161A] line-clamp-2">Serum Abib Heartleaf TECA Capsule</p>
+                  <span class="text-sm font-bold text-[#A33B52] mt-1">395.000đ</span>
+                </a>
+                <a href="sp6.html" class="bg-white rounded-2xl p-3 border border-[#EBD4DC] hover:border-[#5E0B1D] transition-all flex flex-col">
+                  <div class="aspect-square bg-white p-2 mb-2"><img src="images/sp6.sserum.png" alt="Torriden Dive-In Serum" class="w-full h-full object-contain p-2 bg-white"></div>
+                  <p class="text-xs font-semibold text-[#2A161A] line-clamp-2">Serum Torriden Dive-In 50ml</p>
+                  <span class="text-sm font-bold text-[#A33B52] mt-1">385.000đ</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+       
+          <div class="quiz-result-panel result-dull rounded-2xl bg-[#FCF0F3] border border-[#F0DCE2] p-5 sm:p-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+              <div class="lg:col-span-4 space-y-3">
+                <span class="inline-block text-xs font-bold uppercase tracking-wider text-white bg-[#5E0B1D] px-3 py-1 rounded-full">Gợi ý cho Da xỉn màu</span>
+                <h3 class="text-2xl font-bold text-[#5E0B1D]">Bừng sáng tự nhiên, hiệu ứng glass skin</h3>
+                <p class="text-sm text-[#5E3A42] leading-relaxed">Combo nấm truffle trắng d'Alba kết hợp cấp ẩm sâu giúp bề mặt da căng bóng, nâng tông hồng hào rạng rỡ mà không cần nền dày.</p>
+                <a href="products.html" class="btn-wine inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold mt-1">Xem toàn bộ danh mục</a>
+              </div>
+              <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <a href="sp3.html" class="bg-white rounded-2xl p-3 border border-[#EBD4DC] hover:border-[#5E0B1D] transition-all flex flex-col">
+                  <div class="aspect-square bg-white p-2 mb-2"><img src="images/sp3.xk.png" alt="d'Alba White Truffle First Spray Serum" class="w-full h-full object-contain p-2 bg-white"></div>
+                  <p class="text-xs font-semibold text-[#2A161A] line-clamp-2">Xịt dưỡng ẩm d'Alba First Spray Serum</p>
+                  <span class="text-sm font-bold text-[#A33B52] mt-1">420.000đ</span>
+                </a>
+                <a href="sp8.html" class="bg-white rounded-2xl p-3 border border-[#EBD4DC] hover:border-[#5E0B1D] transition-all flex flex-col">
+                  <div class="aspect-square bg-white p-2 mb-2"><img src="images/sp4.1.kcn.png" alt="d'Alba UV Essence Tone-Up" class="w-full h-full object-contain p-2 bg-white"></div>
+                  <p class="text-xs font-semibold text-[#2A161A] line-clamp-2">Kem chống nắng d'Alba UV Essence Tone-Up</p>
+                  <span class="text-sm font-bold text-[#A33B52] mt-1">460.000đ</span>
+                </a>
+                <a href="sp6.html" class="bg-white rounded-2xl p-3 border border-[#EBD4DC] hover:border-[#5E0B1D] transition-all flex flex-col">
+                  <div class="aspect-square bg-white p-2 mb-2"><img src="images/sp6.sserum.png" alt="Torriden Dive-In Serum" class="w-full h-full object-contain p-2 bg-white"></div>
+                  <p class="text-xs font-semibold text-[#2A161A] line-clamp-2">Serum Torriden Dive-In 50ml</p>
+                  <span class="text-sm font-bold text-[#A33B52] mt-1">385.000đ</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="bg-[#3E0914] text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+        <!-- Col 1: Brand -->
+        <div class="space-y-4">
+          <div class="inline-block bg-white/95 rounded-2xl px-4 py-2 shadow-sm">
+            <img src="images/logo.png.webp" alt="Vanna's Skincare" class="h-12 w-auto object-contain">
+          </div>
+          <p class="text-sm text-white/80 leading-relaxed">
+            Vẻ đẹp cá tính, chăm da chuẩn gu. Vanna's Skincare đồng hành cùng bạn trên hành trình xây dựng làn da khỏe mạnh, rạng rỡ mỗi ngày bằng mỹ phẩm chính hãng chọn lọc.
+          </p>
+          <div class="flex items-center gap-3 pt-1">
+            <a href="#" aria-label="Facebook" class="w-9 h-9 rounded-full bg-white/10 hover:bg-[#A33B52] flex items-center justify-center transition-colors">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.5-1.5h1.7V4.9c-.3 0-1.4-.1-2.6-.1-2.6 0-4.3 1.6-4.3 4.4V11H7v3h2.8v8h3.7z"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram" class="w-9 h-9 rounded-full bg-white/10 hover:bg-[#A33B52] flex items-center justify-center transition-colors">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" aria-label="TikTok" class="w-9 h-9 rounded-full bg-white/10 hover:bg-[#A33B52] flex items-center justify-center transition-colors">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M19.6 6.7a4.8 4.8 0 01-3.1-1.2 4.8 4.8 0 01-1.5-3.2h-3.1v12.8a2.7 2.7 0 11-2.7-2.7c.3 0 .6 0 .9.1V9.4a5.8 5.8 0 104.9 5.7V8.5a7.8 7.8 0 004.6 1.5V6.7z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="text-lg font-bold text-[#F9E4EA] mb-4">Liên kết nhanh</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="index.html" class="footer-link">Trang chủ</a></li>
+            <li><a href="products.html" class="footer-link">Tất cả sản phẩm</a></li>
+            <li><a href="sp6.html" class="footer-link">Chi tiết sản phẩm</a></li>
+            <li><a href="cart.html" class="footer-link">Giỏ hàng của bạn</a></li>
+            <li><a href="auth.html" class="footer-link">Đăng nhập / Đăng ký</a></li>
+          </ul>
+        </div>
+
+     
+        <div>
+          <h3 class="text-lg font-bold text-[#F9E4EA] mb-4">Danh mục &amp; Chính sách</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="products.html" class="footer-link">Làm sạch dịu nhẹ</a></li>
+            <li><a href="products.html" class="footer-link">Cấp ẩm &amp; Phục hồi</a></li>
+            <li><a href="products.html" class="footer-link">Chống nắng bảo vệ da</a></li>
+            <li><a href="#" class="footer-link">Hướng dẫn chọn mỹ phẩm</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-lg font-bold text-[#F9E4EA] mb-4">Liên hệ &amp; Ưu đãi</h3>
+          <ul class="space-y-2 text-sm text-white/80 mb-5">
+            <li>Hotline: <strong class="text-white">0327491096</strong></li>
+            <li>Email: contact@khanhsvana.vn</li>
+            <li>Địa chỉ: 123 Nguyễn Sinh Cung, TP.Huế</li>
+          </ul>
+          <form action="auth.html" method="get" class="space-y-2">
+            <label for="newsletter-email" class="block text-xs text-[#F9E4EA] font-medium">Nhận voucher giảm 10% đơn đầu tiên:</label>
+            <div class="flex gap-2">
+              <input id="newsletter-email" type="email" placeholder="Email của bạn..." class="flex-1 min-w-0 h-10 px-3.5 rounded-full bg-white/10 border border-white/25 text-sm text-white placeholder-white/60 focus:outline-none focus:border-[#F9E4EA]">
+              <button type="submit" class="h-10 px-4 rounded-full bg-[#A33B52] hover:bg-[#F9E4EA] hover:text-[#5E0B1D] text-white text-xs font-bold transition-colors shrink-0">Gửi</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex items-center justify-center text-center text-xs text-white/65">
+        <p>© 2026 Vanna's Skincare. Bảo lưu mọi quyền.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Công tắc ẩn bật/tắt popup bằng thuần HTML + CSS -->
+  <input type="checkbox" id="combo-modal-toggle" class="peer hidden">
+
+  <!-- Popup hiển thị chi tiết 3 sản phẩm trong Combo (thuần HTML + CSS, không có JS) -->
+  <div class="fixed inset-0 z-[100] cart-added-box items-center justify-center p-4">
+    <!-- Nền mờ: bấm ra ngoài để đóng -->
+    <label for="combo-modal-toggle" class="absolute inset-0 bg-black/50 backdrop-blur-sm cursor-pointer"></label>
+
+    <div class="relative z-10 bg-white rounded-3xl w-full max-w-2xl p-6 sm:p-7 shadow-2xl border border-[#F0CED8] max-h-[90vh] overflow-y-auto">
+      <label for="combo-modal-toggle" class="absolute top-4 right-4 w-9 h-9 rounded-full hover:bg-[#F9E4EA] text-[#5E0B1D] font-bold flex items-center justify-center cursor-pointer">✕</label>
+
+      <span class="inline-block text-xs font-bold uppercase tracking-wider text-[#A33B52] bg-[#F9E4EA] px-3 py-1 rounded-full mb-2">Ưu đãi tiết kiệm 100.000đ</span>
+      <h3 class="text-2xl font-bold text-[#5E0B1D] mb-1">Chi tiết Combo 3 bước chuẩn gu</h3>
+      <p class="text-sm text-[#6E565B] mb-5">Trọn bộ 3 sản phẩm cơ bản giúp làm sạch sâu và cấp ẩm mỗi ngày:</p>
+
+      <div class="space-y-3 mb-6">
+        <!-- Món 1 -->
+        <div class="flex items-center gap-4 p-3 rounded-2xl border border-[#EBD4DC] bg-[#FDFBFB]">
+          <img src="images/sp1.ntt.png" alt="Nước tẩy trang L'Oréal" class="w-16 h-16 object-contain bg-white rounded-xl p-1 border border-[#F5E7EB]">
+          <div class="flex-1 min-w-0">
+            <span class="text-[11px] font-bold uppercase text-[#A33B52]">Bước 1 · Làm sạch</span>
+            <h4 class="font-semibold text-sm text-[#2A161A]">Nước tẩy trang L'Oréal Paris Micellar Water 3-in-1 (400ml)</h4>
+            <span class="text-sm font-bold text-[#5E0B1D]">195.000đ</span>
+          </div>
+        </div>
+
+        <!-- Món 2 -->
+        <div class="flex items-center gap-4 p-3 rounded-2xl border border-[#EBD4DC] bg-[#FDFBFB]">
+          <img src="images/sp2.srm.png" alt="Gel rửa mặt The Cocoon" class="w-16 h-16 object-contain bg-white rounded-xl p-1 border border-[#F5E7EB]">
+          <div class="flex-1 min-w-0">
+            <span class="text-[11px] font-bold uppercase text-[#A33B52]">Bước 2 · Rửa mặt</span>
+            <h4 class="font-semibold text-sm text-[#2A161A]">Gel rửa mặt bí đao The Cocoon (310ml)</h4>
+            <span class="text-sm font-bold text-[#5E0B1D]">265.000đ</span>
+          </div>
+        </div>
+
+        <!-- Món 3 -->
+        <div class="flex items-center gap-4 p-3 rounded-2xl border border-[#EBD4DC] bg-[#FDFBFB]">
+          <img src="images/sp6.sserum.png" alt="Toner Torriden" class="w-16 h-16 object-contain bg-white rounded-xl p-1 border border-[#F5E7EB]">
+          <div class="flex-1 min-w-0">
+            <span class="text-[11px] font-bold uppercase text-[#A33B52]">Bước 3 · Cấp ẩm</span>
+            <h4 class="font-semibold text-sm text-[#2A161A]">Toner Torriden Dive-In (Cấp ẩm chuyên sâu)</h4>
+            <span class="text-sm font-bold text-[#5E0B1D]">385.000đ</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-4 border-t border-[#F0DCE2]">
+        <div>
+          <span class="block text-xs text-[#9E858B] line-through">Tổng giá lẻ: 960.000đ</span>
+          <span class="text-xl font-bold text-[#A33B52]">Giá combo: 860.000đ</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <label for="combo-modal-toggle" class="h-11 px-5 rounded-full border border-[#EBD4DC] hover:bg-[#FCF0F3] text-[#5E0B1D] text-sm font-semibold inline-flex items-center justify-center cursor-pointer">Đóng</label>
+          <a href="cart.html" class="h-11 px-6 rounded-full bg-[#5E0B1D] hover:bg-[#470816] text-white text-sm font-bold inline-flex items-center justify-center">Đi tới giỏ hàng</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
